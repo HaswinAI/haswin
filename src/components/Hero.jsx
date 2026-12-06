@@ -7,7 +7,7 @@ import ParticlesBackground from './ParticlesBackground';
 import TypewriterText from './TypewriterText';
 import { FaGithub, FaLinkedin, FaYoutube, FaInstagram, FaPython, FaJava, FaDatabase, FaServer, FaBrain } from 'react-icons/fa';
 import { addOptimizedScrollListener } from '../utils/scrollUtils';
-import heroProfileImg from '../assets/hero_profile.jpg';
+import heroProfileImg from '../assets/hero_profile_hidden.jpg';
 
 const Hero = () => {
   const { container, item } = useStaggeredReveal(0.3);

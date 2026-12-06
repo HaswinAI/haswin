@@ -5,7 +5,7 @@ import { useScrollReveal } from '../hooks/useAnimation';
 import ParticlesBackground from './ParticlesBackground';
 import { FaUniversity, FaCode, FaLayerGroup, FaPython, FaBrain, FaRobot } from 'react-icons/fa';
 import CollegeLogo from '../assets/college_logo.png';
-import aboutProfileImg from '../assets/about_profile.jpg';
+import aboutProfileImg from '../assets/about_profile_hidden.jpg';
 
 const About = () => {
   const { controls, variants } = useScrollReveal();
